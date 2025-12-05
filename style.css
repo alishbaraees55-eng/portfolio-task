@@ -1,0 +1,38 @@
+.banner img{
+    width: 1600px;
+    height: 600px;
+}
+.profile-pic img{
+    border-radius: 110px;
+    margin-left: 38%;
+    width: 20%;
+    height: 20%;
+
+}
+.heading-1{
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 90px;
+}
+.intro{
+    text-align: justify;
+    width: 900px;
+    margin-left: 20%;
+}
+.intro h3{
+    text-align: center;
+}
+.btn button{
+    background-color: grey;
+    padding: 10px;
+    border-radius: 30px;
+    margin-left: 670px;
+    border: none;
+    color: white;
+    margin-top: 30px;
+
+
+}
+.btn button:hover{
+    background-color:rgb(43, 39, 39)
+}
